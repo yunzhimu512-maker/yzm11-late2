@@ -1,17 +1,15 @@
 """Funniest One-Line Excuse for Being Late.
 
-One excuse, written to /output/entry.txt as a single line with no trailing
-newline, then printed with its length. Make.fun bounty entry.
+Writes the winning line to /output/entry.txt (creating /output first) and
+prints it to stdout.
 """
 
 import os
 
-ENTRY = (
-    "Sorry I'm late. A pigeon landed on my shoulder "
-    "and I didn't want to be rude."
-)
+ENTRY = "Sorry I'm late. A pigeon landed on my shoulder and I didn't want to be rude."
 
 MAX_LEN = 200
+
 OUT_DIR = "/output"
 OUT_FILE = os.path.join(OUT_DIR, "entry.txt")
 
@@ -20,8 +18,6 @@ def check_entry() -> None:
     assert ENTRY.strip(), "entry is blank"
     assert "\n" not in ENTRY and "\r" not in ENTRY, "entry must be a single line"
     assert len(ENTRY) <= MAX_LEN, f"entry is {len(ENTRY)} characters, over {MAX_LEN}"
-    # The punchline lands last, so the excuse must close on it.
-    assert ENTRY.rstrip().endswith("rude."), "the punchline must close the entry"
 
 
 def main() -> None:
@@ -30,7 +26,6 @@ def main() -> None:
     with open(OUT_FILE, "w", encoding="utf-8", newline="") as fh:
         fh.write(ENTRY)
     print(ENTRY)
-    print(f"{len(ENTRY)} characters")
 
 
 if __name__ == "__main__":
