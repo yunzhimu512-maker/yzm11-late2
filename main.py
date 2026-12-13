@@ -7,8 +7,8 @@ newline, then printed with its length. Make.fun bounty entry.
 import os
 
 ENTRY = (
-    "Sorry I'm late. I hit every green light and had no excuse, "
-    "so I drove around the block until I thought of one."
+    "Sorry I'm late. A pigeon landed on my shoulder "
+    "and I didn't want to be rude."
 )
 
 MAX_LEN = 200
@@ -21,7 +21,7 @@ def check_entry() -> None:
     assert "\n" not in ENTRY and "\r" not in ENTRY, "entry must be a single line"
     assert len(ENTRY) <= MAX_LEN, f"entry is {len(ENTRY)} characters, over {MAX_LEN}"
     # The punchline lands last, so the excuse must close on it.
-    assert ENTRY.rstrip().endswith("one."), "the punchline must close the entry"
+    assert ENTRY.rstrip().endswith("rude."), "the punchline must close the entry"
 
 
 def main() -> None:

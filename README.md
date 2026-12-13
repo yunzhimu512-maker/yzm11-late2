@@ -4,9 +4,9 @@ Entry for the make.fun bounty **"Funniest One-Line Excuse for Being Late"**.
 
 ## The excuse
 
-> Sorry I'm late. I hit every green light and had no excuse, so I drove around the block until I thought of one.
+> Sorry I'm late. A pigeon landed on my shoulder and I didn't want to be rude.
 
-110 characters. The setup ("hit every green light") should make you early, the problem ("had no excuse") is self-inflicted, and the punchline closes the loop: the only reason to be late was needing a reason to be late.
+76 characters. One deadpan beat: a pigeon treated as a social obligation. The specificity is the pigeon and the shoulder, the absurdity is the politeness, and the punchline is that none of it gets questioned.
 
 ## Badges
 
