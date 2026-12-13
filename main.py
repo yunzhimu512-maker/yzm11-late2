@@ -6,7 +6,7 @@ prints it to stdout.
 
 import os
 
-ENTRY = "Sorry I'm late. A pigeon landed on my shoulder and I didn't want to be rude."
+ENTRY = "My alarm went off, I snoozed it with such confidence that my phone assumed I had retired."
 
 MAX_LEN = 200
 

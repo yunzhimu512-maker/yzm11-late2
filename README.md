@@ -1,6 +1,6 @@
 # One Line: The Funniest Excuse for Being Late
 
-> Sorry I'm late. A pigeon landed on my shoulder and I didn't want to be rude.
+> My alarm went off, I snoozed it with such confidence that my phone assumed I had retired.
 
 A one-line entry for the make.fun bounty [One Line: The Funniest Excuse for Being Late](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64). `main.py` writes the line to `/output/entry.txt` and prints it.
 
